@@ -14,15 +14,6 @@ package cj_excel
 import std.collection.ArrayList
 import std.fs.*
 
-/**
- * 库版本号
- */
-public let VERSION: String = "1.0.0"
-
-/**
- * 库名称
- */
-public let NAME: String = "cj_excel"
 
 /**
  * 从二维数组创建工作簿

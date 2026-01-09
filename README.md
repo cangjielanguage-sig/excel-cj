@@ -155,8 +155,6 @@ CSV 读写配置。
 | `openExcel(filePath: String): Workbook` | 打开 Excel 文件（自动识别 .xlsx/.csv 格式）|
 | `generateXlsxContents(workbook: Workbook): ArrayList<XlsxFileEntry>` | 生成 XLSX 文件内容列表（用于高级自定义）|
 | `generateCsvContent(sheet: Sheet): String` | 生成单个工作表的 CSV 内容 |
-| `VERSION: String` | 库版本号 ("1.0.0") |
-| `NAME: String` | 库名称 ("cj_excel") |
 
 ### 读写类
 
@@ -507,14 +505,4 @@ main() {
 ## 贡献
 
 欢迎提交 Issue 和 Pull Request！
-
-## 版本历史
-
-### v1.0.0
-- 初始版本
-- 支持 CSV 文件读写
-- 支持 XLSX 文件读写
-- 完整的工作簿、工作表、单元格 API
-- 单元测试覆盖
-
 
