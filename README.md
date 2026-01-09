@@ -1,14 +1,15 @@
 # cj_excel
 
-一个使用仓颉（Cangjie）语言开发的 Excel 文件处理库，支持 CSV 和 XLSX 格式的读取和写入。
+一个使用仓颉（Cangjie）语言开发的 Excel 文件处理库，支持  XLSX以及CSV 格式的读取和写入。
 
 ## 功能特性
 
-- ✅ **CSV 文件支持**
-  - 读取 CSV 文件
-  - 写入 CSV 文件
-  - 可配置分隔符、引用符等参数
-  - 自动处理特殊字符转义
+- ✅ **XLSX 文件支持**
+  - 读取 XLSX 文件
+  - 写入 XLSX 文件
+  - 支持多工作表
+  - 支持共享字符串表
+
 
 - ✅ **XLSX 文件支持**
   - 读取 XLSX 文件
@@ -498,7 +499,7 @@ cj_excel/
 
 ## 许可证
 
-MIT License
+本项目基于 [Apache License](./LICENSE) ，请自由地享受和参与开源。
 
 ## 贡献
 
