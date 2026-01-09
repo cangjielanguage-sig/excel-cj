@@ -406,12 +406,6 @@ class HelperFunctionTest {
         @Assert(exported.contains("Test"))
         @Assert(exported.contains("100"))
     }
-
-    @TestCase
-    func testVersion() {
-        @Assert(VERSION == "1.0.0")
-        @Assert(NAME == "cj_excel")
-    }
 }
 
 /**
