@@ -1,4 +1,4 @@
-# cj_excel
+# excel-cj
 
 一个使用仓颉（Cangjie）语言开发的 Excel 文件处理库，支持 XLSX、CSV 格式的读取和写入。
 
@@ -40,7 +40,7 @@
 ## 目录结构
 
 ```
-cj_excel/
+excel-cj/
 ├── src/
 │   ├── cj_excel.cj      # 主模块，导出公共接口
 │   ├── cell.cj          # 单元格定义
@@ -192,7 +192,7 @@ cjpm test
 
 ```toml
 [dependencies]
-  cj_excel = { path = "path/to/cj_excel" }
+  excel_cj = { path = "path/to/excel-cj" }
 ```
 
 ### 环境要求
@@ -206,7 +206,7 @@ cjpm test
 ### 导入库
 
 ```cangjie
-import cj_excel.*
+import excel_cj.*
 ```
 
 ### 读取 XLSX 文件

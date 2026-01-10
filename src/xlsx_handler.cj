@@ -10,7 +10,7 @@
  * XLSX处理模块
  * 提供XLSX格式的XML生成和读取功能
  */
-package cj_excel
+package excel_cj
 
 import std.collection.ArrayList
 import std.collection.HashMap

@@ -8,11 +8,11 @@
 
 
 /**
- * cj_excel 单元测试
+ * excel-cj 单元测试
  */
-package cj_excel.test
+package excel_cj.test
 
-import cj_excel.*
+import excel_cj.*
 import std.unittest.*
 import std.unittest.testmacro.*
 import std.fs.*

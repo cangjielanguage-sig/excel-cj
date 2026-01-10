@@ -9,7 +9,7 @@
 /**
  * 工作簿模块
  */
-package cj_excel
+package excel_cj
 
 import std.collection.HashMap
 

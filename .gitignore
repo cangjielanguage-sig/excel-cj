@@ -1,0 +1,69 @@
+# ===========================
+# Cangjie 项目忽略规则
+# ===========================
+
+# 编译输出目录
+target/
+
+# 编译生成的文件
+*.cjo
+*.a
+*.exe
+*.dll
+*.so
+*.dylib
+*.lock
+
+# 增量编译和缓存文件
+incremental-cache.json
+*-cache.json
+
+# 宏展开生成的文件
+*.macrocall
+
+# 依赖锁定文件（如果是库项目，可以选择不忽略）
+# cjpm.lock
+
+# ===========================
+# IDE 配置文件
+# ===========================
+.idea/
+.vscode/
+.cursor/
+*.swp
+*.swo
+*~
+.cache/
+
+# ===========================
+# 系统文件
+# ===========================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+.directory
+
+# ===========================
+# 测试生成的临时文件
+# ===========================
+test_*.xlsx
+test_*.csv
+output_*.xlsx
+output_*.csv
+
+# ===========================
+# 日志文件
+# ===========================
+*.log
+logs/

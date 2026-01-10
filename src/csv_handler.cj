@@ -9,7 +9,7 @@
 /**
  * CSV处理模块
  */
-package cj_excel
+package excel_cj
 
 /**
  * CSV配置类

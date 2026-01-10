@@ -12,7 +12,7 @@
  * 
  * ZIP 文件格式参考: https://pkware.cachefly.net/webdocs/casestudies/APPNOTE.TXT
  */
-package cj_excel
+package excel_cj
 
 import std.collection.ArrayList
 import std.collection.HashMap

@@ -7,9 +7,9 @@
  */
  
 /**
- * cj_excel - 仓颉语言Excel处理库
+ * excel-cj - 仓颉语言Excel处理库
  */
-package cj_excel
+package excel_cj
 
 import std.collection.ArrayList
 import std.fs.*

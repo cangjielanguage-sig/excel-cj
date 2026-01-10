@@ -7,7 +7,7 @@
 
 [package]
   cjc-version = "1.0.4"
-  name = "cj_excel"
+  name = "excel_cj"
   description = "A Cangjie library for reading and writing Excel files (xlsx, csv)"
   version = "1.0.0"
   target-dir = ""
